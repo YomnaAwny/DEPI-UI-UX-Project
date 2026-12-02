@@ -45,3 +45,5 @@ Hossam El-Gazzar
 # Project Files:  
 UX Research: https://www.figma.com/board/NAK1J7uoQUeYmefCv2auus/UX-Zero-Waste-14-11-2026-YA?node-id=0-1&t=omMW2tMbAesdSAFS-1  
 UI Design: https://www.figma.com/design/zMT4cHhFOZVKh5YJ3LD1i7/UI-Zero-Waste-21-11-2026-YA?node-id=0-1&t=2gl5zOvAqa8tf5dD-1
+
+Landing Page, Case Study and presentation can be found in the UI Design link.
