@@ -32,7 +32,6 @@ Mahmoud Hasan Mahmoud Amara
 # Key Performance Indicators (KPIs)
 
 - 90% completion of planned project deliverables.
-- xx% user satisfaction. (yet to be tested)
 - Completion of user research and persona development before the design phase.
 - Creation of wireframes and prototypes for all required user flows.
 - Consistent application of design system components across all screens.
